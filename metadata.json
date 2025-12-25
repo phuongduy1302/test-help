@@ -1,0 +1,7 @@
+{
+  "name": "CAG Pro HR & Task Manager",
+  "description": "Hệ thống quản lý nhân sự và giao việc hiệu quả cho CAG Pro, tích hợp theo dõi tiến độ và đánh giá hiệu suất bằng AI.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
